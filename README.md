@@ -21,3 +21,7 @@ Public Cookie Cats dataset, 90,189 players: https://www.kaggle.com/datasets/alha
 
 
 ![Dashboard](/dashboard/dashboard.png)
+
+
+## Recommendation
+Keep the first gate at level 30. Day-7 retention was significantly lower at level 40.
